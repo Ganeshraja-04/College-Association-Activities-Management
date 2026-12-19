@@ -1,0 +1,382 @@
+.gallery-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 32px;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.gallery-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gallery-header h1 {
+  margin: 14px 0 6px;
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.gallery-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.add-photo-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-photo-button:hover {
+  background: #1d4ed8;
+}
+
+/* FORM */
+
+.gallery-form,
+.gallery-list {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.gallery-form h2,
+.gallery-list h2 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 20px;
+}
+
+.gallery-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.gallery-form label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.gallery-form input,
+.gallery-form select {
+  width: 100%;
+  box-sizing: border-box;
+  height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+.gallery-form input:focus,
+.gallery-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.gallery-caption-field {
+  grid-column: 1 / -1;
+}
+
+.gallery-form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.save-photo-button,
+.cancel-photo-button {
+  border: none;
+  border-radius: 7px;
+  padding: 11px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-photo-button {
+  background: #2563eb;
+  color: white;
+}
+
+.cancel-photo-button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+/* MESSAGE */
+
+.gallery-message {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.gallery-message.success {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  color: #15803d;
+}
+
+.gallery-message.error {
+  background: #fef2f2;
+  border-color: #fecaca;
+  color: #dc2626;
+}
+
+/* GALLERY */
+
+.gallery-list-header p {
+  margin: 0 0 20px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.gallery-card {
+  overflow: hidden;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.08);
+}
+
+.gallery-image-container {
+  width: 100%;
+  height: 210px;
+  background: #f1f5f9;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.gallery-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-card-content {
+  padding: 16px;
+}
+
+.gallery-card-content h3 {
+  margin: 0 0 7px;
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.gallery-caption {
+  margin: 0 0 14px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.gallery-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.gallery-actions button {
+  border: none;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-photo-button {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.edit-photo-button {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.delete-photo-button {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.save-edit-button {
+  background: #2563eb;
+  color: white;
+}
+
+.cancel-edit-button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.edit-caption-input {
+  width: 100%;
+  box-sizing: border-box;
+  height: 38px;
+  padding: 8px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+/* EMPTY */
+
+.empty-gallery {
+  text-align: center;
+  padding: 50px;
+  color: #94a3b8;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+}
+
+/* MODAL */
+
+.photo-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.photo-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow: auto;
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+}
+
+.photo-modal-content img {
+  max-width: 100%;
+  max-height: 65vh;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.photo-modal-content h2 {
+  margin: 15px 0 5px;
+  color: #0f172a;
+}
+
+.photo-modal-content p {
+  margin: 0;
+  color: #64748b;
+}
+
+.photo-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 50%;
+  background: #f1f5f9;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 800px) {
+  .gallery-page {
+    padding: 24px;
+  }
+
+  .gallery-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-caption-field {
+    grid-column: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-page {
+    padding: 18px;
+  }
+
+  .gallery-header {
+    flex-direction: column;
+  }
+
+  .add-photo-button {
+    width: 100%;
+  }
+
+  .gallery-form,
+  .gallery-list {
+    padding: 18px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-form-buttons {
+    flex-direction: column;
+  }
+
+  .save-photo-button,
+  .cancel-photo-button {
+    width: 100%;
+  }
+}

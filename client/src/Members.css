@@ -1,0 +1,384 @@
+.members-page {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 32px;
+  color: #1e293b;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.members-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.members-header h1 {
+  margin: 14px 0 6px;
+  font-size: 30px;
+  color: #0f172a;
+}
+
+.members-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.add-member-button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-member-button:hover {
+  background: #1d4ed8;
+}
+
+.member-form,
+.members-list {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.05);
+}
+
+.member-form h2,
+.members-list h2 {
+  margin: 0 0 8px;
+  color: #0f172a;
+  font-size: 20px;
+}
+
+.member-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.member-form label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.member-form input,
+.member-form select {
+  width: 100%;
+  box-sizing: border-box;
+  height: 42px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+.member-form input:focus,
+.member-form select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.08);
+}
+
+.photo-field input {
+  padding: 9px;
+}
+
+.member-form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.save-member-button,
+.cancel-member-button {
+  border: none;
+  border-radius: 7px;
+  padding: 11px 20px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-member-button {
+  background: #2563eb;
+  color: white;
+}
+
+.cancel-member-button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.member-message {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  border-radius: 8px;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.members-list-header p {
+  margin: 0 0 18px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.member-table-container {
+  overflow-x: auto;
+}
+
+.member-table-container table {
+  width: 100%;
+  min-width: 950px;
+  border-collapse: collapse;
+}
+
+.member-table-container th {
+  background: #f8fafc;
+  color: #475569;
+  text-align: left;
+  padding: 13px;
+  font-size: 12px;
+  text-transform: uppercase;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.member-table-container td {
+  padding: 13px;
+  border-bottom: 1px solid #eef2f7;
+  font-size: 13px;
+}
+
+.member-table-container tbody tr:hover {
+  background: #f8fbff;
+}
+
+.member-photo,
+.member-photo-placeholder {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+.member-photo {
+  object-fit: cover;
+}
+
+.member-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+.member-name {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.position-badge {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.member-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.view-member-button,
+.edit-member-button,
+.delete-member-button {
+  border: none;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.view-member-button {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.edit-member-button {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.delete-member-button {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.empty-members {
+  text-align: center;
+  padding: 45px;
+  color: #94a3b8;
+  border: 1px dashed #cbd5e1;
+  border-radius: 8px;
+}
+
+/* MODAL */
+
+.member-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.member-modal-content {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 14px;
+  padding: 30px;
+}
+
+.member-modal-close {
+  position: absolute;
+  top: 15px;
+  right: 17px;
+  border: none;
+  background: #f1f5f9;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.member-profile {
+  text-align: center;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.member-large-photo,
+.member-large-placeholder {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: auto;
+}
+
+.member-large-photo {
+  object-fit: cover;
+}
+
+.member-large-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dbeafe;
+  color: #2563eb;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.member-profile h2 {
+  margin: 14px 0 5px;
+  color: #0f172a;
+}
+
+.modal-position {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.member-details {
+  margin-top: 15px;
+}
+
+.member-details p {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+  margin: 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.member-details strong {
+  color: #334155;
+}
+
+.member-details span {
+  color: #64748b;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+  .members-page {
+    padding: 24px;
+  }
+
+  .member-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .members-page {
+    padding: 18px;
+  }
+
+  .members-header {
+    flex-direction: column;
+  }
+
+  .add-member-button {
+    width: 100%;
+  }
+
+  .member-form,
+  .members-list {
+    padding: 18px;
+  }
+
+  .member-form-buttons {
+    flex-direction: column;
+  }
+
+  .save-member-button,
+  .cancel-member-button {
+    width: 100%;
+  }
+}

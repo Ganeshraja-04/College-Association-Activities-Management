@@ -1,0 +1,225 @@
+.treasurer-dashboard {
+  min-height: 100vh;
+  display: flex;
+  background: #f5f7fb;
+}
+
+.treasurer-sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #172033;
+  padding: 25px 15px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.treasurer-logo {
+  color: white;
+  padding: 5px 10px 30px;
+}
+
+.treasurer-logo h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.treasurer-logo span {
+  color: #aeb7c7;
+  font-size: 12px;
+}
+
+.treasurer-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.treasurer-nav {
+  border: none;
+  background: transparent;
+  color: #c5ccda;
+  padding: 13px 15px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.treasurer-nav span {
+  margin-right: 12px;
+}
+
+.treasurer-nav:hover,
+.treasurer-nav.active {
+  background: #2563eb;
+  color: white;
+}
+
+.treasurer-logout {
+  margin-top: auto;
+  border: none;
+  background: #dc2626;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.treasurer-main {
+  flex: 1;
+  padding: 30px;
+}
+
+.treasurer-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.treasurer-header h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 28px;
+}
+
+.treasurer-header p {
+  margin: 6px 0 0;
+  color: #697386;
+}
+
+.treasurer-user {
+  text-align: right;
+}
+
+.treasurer-user strong,
+.treasurer-user span {
+  display: block;
+}
+
+.treasurer-user strong {
+  color: #172033;
+}
+
+.treasurer-user span {
+  color: #2563eb;
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.treasurer-welcome {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.treasurer-welcome h2 {
+  margin: 0 0 8px;
+  color: #172033;
+}
+
+.treasurer-welcome p {
+  margin: 0;
+  color: #697386;
+}
+
+.treasurer-cards {
+  display: grid;
+  grid-template-columns: minmax(280px, 500px);
+}
+
+.treasurer-card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-icon {
+  width: 45px;
+  height: 45px;
+  background: #e8f0ff;
+  color: #2563eb;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+
+.treasurer-card h3 {
+  margin: 0 0 8px;
+  color: #172033;
+}
+
+.treasurer-card p {
+  color: #697386;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.treasurer-card button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 11px 17px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .treasurer-sidebar {
+    width: 190px;
+  }
+
+  .treasurer-main {
+    padding: 20px;
+  }
+
+  .treasurer-header {
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 600px) {
+  .treasurer-dashboard {
+    flex-direction: column;
+  }
+
+  .treasurer-sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .treasurer-sidebar nav {
+    flex-direction: row;
+  }
+
+  .treasurer-nav {
+    flex: 1;
+  }
+
+  .treasurer-logout {
+    margin-top: 15px;
+  }
+
+  .treasurer-header {
+    flex-direction: column;
+  }
+
+  .treasurer-user {
+    text-align: left;
+  }
+
+  .treasurer-cards {
+    grid-template-columns: 1fr;
+  }
+}
